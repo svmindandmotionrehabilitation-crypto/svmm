@@ -832,7 +832,7 @@ footer .footer-brand-image img {
   max-width: 100%;
   object-fit: cover;
   object-position: center;
-  border-radius: 50%;
+  border-radius: 0;
   aspect-ratio: 1 / 1;
 }
 @media (max-width: 950px) {

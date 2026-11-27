@@ -803,3 +803,40 @@ footer .copyright {
     text-align: left;
   }
 }
+
+
+/* Footer brand image: circular image anchored at the far left. */
+footer .footer-grid {
+  grid-template-columns: 150px 1.15fr 1fr .8fr;
+  align-items: start;
+}
+footer .footer-brand-image {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  min-width: 0;
+}
+footer .footer-brand-image img {
+  display: block;
+  width: 132px;
+  height: 132px;
+  max-width: 100%;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 50%;
+  aspect-ratio: 1 / 1;
+}
+@media (max-width: 950px) {
+  footer .footer-grid {
+    grid-template-columns: 130px repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 520px) {
+  footer .footer-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  footer .footer-brand-image img {
+    width: 112px;
+    height: 112px;
+  }
+}

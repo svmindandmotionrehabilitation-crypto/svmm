@@ -832,9 +832,10 @@ footer .footer-brand-image img {
   max-width: 100%;
   object-fit: contain;
   object-position: center;
-  background: #fff;
+  background: transparent;
   border-radius: 0;
   aspect-ratio: 1 / 1;
+  opacity: 0.18;
 }
 @media (max-width: 950px) {
   footer .footer-grid {

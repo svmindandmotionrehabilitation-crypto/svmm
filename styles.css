@@ -974,3 +974,24 @@ footer .footer-contact-social .footer-social a {
     height: min(68vw, 230px);
   }
 }
+
+/* Push the Contact + Follow Us stack to the far-right edge of the footer. */
+footer .footer-contact-social {
+  justify-self: end;
+  width: max-content;
+  max-width: 100%;
+  margin-left: auto;
+}
+@media (max-width: 950px) {
+  footer .footer-contact-social {
+    justify-self: end;
+    margin-left: auto;
+  }
+}
+@media (max-width: 520px) {
+  footer .footer-contact-social {
+    justify-self: start;
+    width: 100%;
+    margin-left: 0;
+  }
+}

@@ -735,3 +735,71 @@ footer .footer-grid a.footer-phone[href="tel:8340023505"] {
     font-size: 13px !important;
   }
 }
+
+/* Footer layout refinement after removing the logo column. */
+footer {
+  padding: 48px 0 20px;
+}
+footer .footer-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr .8fr;
+  align-items: start;
+  justify-content: space-between;
+  gap: clamp(28px, 5vw, 72px);
+  max-width: 1040px;
+  margin-inline: auto;
+}
+footer .footer-grid > div {
+  min-width: 0;
+}
+footer .footer-grid h4 {
+  margin: 0 0 16px;
+  text-align: left;
+}
+footer .footer-grid > div > a {
+  width: fit-content;
+  max-width: 100%;
+  margin: 8px 0;
+  text-align: left;
+  line-height: 1.65 !important;
+}
+footer .footer-grid .footer-social a {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  width: fit-content;
+}
+footer .footer-grid .footer-social .social-icon {
+  flex: 0 0 34px;
+}
+footer .copyright {
+  max-width: 1040px;
+  margin: 30px auto 0;
+  padding-top: 18px;
+  text-align: center;
+}
+@media (max-width: 950px) {
+  footer .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px 44px;
+  }
+}
+@media (max-width: 520px) {
+  footer {
+    padding: 38px 0 18px;
+  }
+  footer .footer-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 22px;
+  }
+  footer .footer-grid h4 {
+    margin-bottom: 10px;
+  }
+  footer .footer-grid > div > a {
+    margin: 7px 0;
+  }
+  footer .copyright {
+    margin-top: 24px;
+    text-align: left;
+  }
+}

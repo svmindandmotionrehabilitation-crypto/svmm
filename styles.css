@@ -805,7 +805,7 @@ footer .copyright {
 }
 
 
-/* Footer layout uses flexbox, with the circular centre image on the left. */
+/* Footer layout uses flexbox, with the centre image enlarged on the left. */
 footer .footer-grid {
   display: flex;
   flex-direction: row;
@@ -820,15 +820,15 @@ footer .footer-grid > div {
 }
 footer .footer-grid > .footer-brand-image {
   display: flex;
-  flex: 0 0 150px;
+  flex: 0 0 190px;
   justify-content: flex-start;
   align-items: flex-start;
   min-width: 0;
 }
 footer .footer-brand-image img {
   display: block;
-  width: 156px;
-  height: 156px;
+  width: 190px;
+  height: 190px;
   max-width: 100%;
   object-fit: contain;
   object-position: center;
@@ -841,7 +841,11 @@ footer .footer-brand-image img {
     gap: 28px 36px;
   }
   footer .footer-grid > .footer-brand-image {
-    flex-basis: 130px;
+    flex-basis: 160px;
+  }
+  footer .footer-brand-image img {
+    width: 160px;
+    height: 160px;
   }
 }
 @media (max-width: 520px) {
@@ -855,7 +859,7 @@ footer .footer-brand-image img {
     width: 100%;
   }
   footer .footer-brand-image img {
-    width: 112px;
-    height: 112px;
+    width: 140px;
+    height: 140px;
   }
 }
